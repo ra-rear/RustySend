@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07130E" />
+      <stop offset="55%" stop-color="#0C3B27" />
+      <stop offset="100%" stop-color="#061A10" />
+    </linearGradient>
+    <radialGradient id="haloGrad" cx="54" cy="48" r="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#19D68F" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#07130E" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="glyphGrad" x1="54" y1="28" x2="54" y2="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#D8FFEE" />
+    </linearGradient>
+    <linearGradient id="sparkGrad" x1="70" y1="24" x2="82" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3EE6A5" />
+      <stop offset="100%" stop-color="#8CFFD4" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="100" height="100" rx="26" fill="url(#bgGrad)" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1" />
+  <circle cx="54" cy="48" r="44" fill="url(#haloGrad)" />
+  <path d="M35,68 L73,68 A4,4 0 0 0 77,64 L77,56 L69,56 L69,60 L39,60 L39,56 L31,56 L31,64 A4,4 0 0 0 35,68 Z" fill="url(#glyphGrad)" />
+  <path d="M54,62 L54,30 M54,30 L41,43 M54,30 L67,43" fill="none" stroke="url(#glyphGrad)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M76,24 C76.7,27.4 78.4,29.1 81.8,29.8 C78.4,30.5 76.7,32.2 76,35.6 C75.3,32.2 73.6,30.5 70.2,29.8 C73.6,29.1 75.3,27.4 76,24 Z" fill="url(#sparkGrad)" />
+</svg>

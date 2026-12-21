@@ -1,5 +1,7 @@
 # RustySend
 
+<img src=".github/rustysend_icon.svg" width="96" alt="RustySend icon">
+
 A lightweight, LocalSend-compatible file sharing app for Android, built with a
 **Rust core** and a small Java/WebView shell. No Gradle, no Flutter, no AndroidX.
 
