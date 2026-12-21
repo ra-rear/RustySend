@@ -70,7 +70,6 @@ project. Huge thanks to:
 - [LocalSend](https://localsend.org) and its [source code](https://github.com/localsend/localsend)
 - The [LocalSend protocol specification](https://github.com/localsend/protocol)
 - [Rust](https://www.rust-lang.org/), [rustls](https://github.com/rustls/rustls), [ring](https://github.com/briansmith/ring), [qrcodegen](https://github.com/nayuki/QR-Code-generator)
-- [Termux](https://termux.dev) and the OpenCode Android environment used to build it
 
 ## License
 
