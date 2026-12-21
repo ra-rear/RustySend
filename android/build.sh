@@ -46,7 +46,10 @@ export CARGO_TARGET_DIR
 # Cross-compiling on a non-Android host (e.g. GitHub Actions): use the NDK.
 if [ -n "${ANDROID_NDK_HOME:-}" ]; then
     TC="$ANDROID_NDK_HOME/toolchains/llvm/prebuilt/linux-x86_64"
-    CLANG="$(ls "$TC"/bin/aarch64-linux-android*-clang 2>/dev/null | head -1)"
+    CLANG="$TC/bin/aarch64-linux-android26-clang"
+    if [ ! -x "$CLANG" ]; then
+        CLANG="$(ls "$TC"/bin/aarch64-linux-android*-clang 2>/dev/null | head -1)"
+    fi
     if [ -n "$CLANG" ]; then
         export CC_aarch64_linux_android="$CLANG"
         export AR_aarch64_linux_android="$TC/bin/llvm-ar"
@@ -60,7 +63,7 @@ MIN_SDK=26
 TARGET_SDK=35
 
 echo "==> [1/7] Compiling Rust core for aarch64-linux-android"
-(cd "$CORE" && cargo build --release --target aarch64-linux-android)
+(cd "$CORE" && cargo build --release --target aarch64-linux-android --lib)
 SO="$CARGO_TARGET_DIR/aarch64-linux-android/release/liblocalsend_core.so"
 test -f "$SO"
 
