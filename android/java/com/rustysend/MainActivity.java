@@ -694,7 +694,7 @@ public class MainActivity extends Activity {
                         ContentValues v = new ContentValues();
                         v.put(MediaStore.MediaColumns.DISPLAY_NAME, name);
                         v.put(MediaStore.MediaColumns.MIME_TYPE, mime);
-                        v.put(MediaStore.MediaColumns.RELATIVE_PATH, Environment.DIRECTORY_DOWNLOADS + "/LocalSend");
+                        v.put(MediaStore.MediaColumns.RELATIVE_PATH, Environment.DIRECTORY_DOWNLOADS + "/RustySend");
                         v.put(MediaStore.MediaColumns.IS_PENDING, 1);
                         Uri uri = getContentResolver().insert(MediaStore.Downloads.EXTERNAL_CONTENT_URI, v);
                         if (uri == null) throw new RuntimeException("insert failed");
@@ -707,9 +707,9 @@ public class MainActivity extends Activity {
                         v.clear();
                         v.put(MediaStore.MediaColumns.IS_PENDING, 0);
                         getContentResolver().update(uri, v, null, null);
-                        toast("Saved to Downloads/LocalSend");
+                        toast("Saved to Downloads/RustySend");
                     } else {
-                        File dir = new File(Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS), "LocalSend");
+                        File dir = new File(Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS), "RustySend");
                         if (!dir.exists()) dir.mkdirs();
                         File dst = new File(dir, name);
                         try (InputStream in = new FileInputStream(src);
@@ -718,7 +718,7 @@ public class MainActivity extends Activity {
                             int r;
                             while ((r = in.read(buf)) > 0) os.write(buf, 0, r);
                         }
-                        toast("Saved to Downloads/LocalSend");
+                        toast("Saved to Downloads/RustySend");
                     }
                 } catch (Exception e) {
                     toast("Save failed: " + e.getMessage());

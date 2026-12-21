@@ -12,6 +12,15 @@ A lightweight, LocalSend-compatible file sharing app for Android, built with a
 - **Min Android:** 8.0 (API 26), arm64-v8a
 - **Protocol:** [LocalSend REST API v2.2](https://github.com/localsend/protocol)
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/receive-light.webp" width="210" alt="Receive screen">
+  <img src="docs/screenshots/send-dark.webp" width="210" alt="Send screen">
+  <img src="docs/screenshots/incoming-dark.webp" width="210" alt="Incoming transfer dialog">
+  <img src="docs/screenshots/settings-amoled.webp" width="210" alt="Settings with AMOLED theme">
+</p>
+
 ## Features
 
 - Two-way device discovery: UDP multicast (`224.0.0.167:53317`) plus subnet scan
