@@ -1,0 +1,16 @@
+# Build outputs
+target/
+android/build/
+android/RustySend.apk
+
+# Editor / OS noise
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Local test output
+*.log
+
+# Never commit build outputs
+*.apk
