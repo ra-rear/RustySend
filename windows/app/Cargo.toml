@@ -1,0 +1,24 @@
+[package]
+name = "rustysend"
+version = "1.0.0"
+edition = "2021"
+description = "RustySend for Windows - LocalSend-compatible file sharing in Rust"
+
+[[bin]]
+name = "RustySend"
+path = "src/main.rs"
+
+[dependencies]
+localsend_core = { path = "../../core" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+wry = "0.58"
+winit = "0.30"
+rfd = "0.18"
+if-addrs = "0.13"
+mime_guess = "2"
+clipboard-win = "5"
+open = "5"
+
+[build-dependencies]
+embed-resource = "3"
